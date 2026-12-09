@@ -1,8 +1,8 @@
 {
-  "version": "2026-12-08",
-  "build_time": 1796690814,
-  "sha256": "112e95a38319d7de6cd74b1682b8d79320c2a17ccdaebc7cb83af0a1397e15a1",
-  "ranges": 134023,
-  "size": 7483563,
-  "size_gzip": 842438
+  "version": "2026-12-09",
+  "build_time": 1796777350,
+  "sha256": "eb2c21a1cad2c81c4fc78c13e9703e9aa78578d307984193562df742bb848c18",
+  "ranges": 134038,
+  "size": 7484256,
+  "size_gzip": 842138
 }
